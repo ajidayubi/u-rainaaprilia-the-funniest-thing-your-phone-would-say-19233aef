@@ -16,7 +16,7 @@ ENTRY = (
 
 
 def main():
-    # The sandbox provides /output; locally, fall back to ./output.
+    # Sandbox runs write to /output; local runs fall back to ./output.
     out_dir = "/output" if os.path.isdir("/output") else "output"
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
